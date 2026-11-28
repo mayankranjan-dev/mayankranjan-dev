@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="338" viewBox="0 0 1080 338" role="img" aria-label="PARICHAY In — Voice-first city itinerary planning; 3 DOCUMENT FORMATS">
+<defs><clipPath id="clip"><rect width="1080" height="338" rx="18"/></clipPath>
+<style>text{font-family:'Segoe UI',Arial,sans-serif}.kicker{font-size:15px;font-weight:800;letter-spacing:2px;fill:#13B8AD}.heading{font-size:50px;font-weight:800;letter-spacing:-1px;fill:#F5F3EE}.desc{font-size:21px;font-weight:500;fill:#BAC5C1}.metric{font-size:69px;font-weight:850;letter-spacing:-2px;fill:#13B8AD}.mlabel{font-size:15px;font-weight:700;letter-spacing:1px;fill:#A8B1AE}</style></defs>
+<g clip-path="url(#clip)"><rect width="1080" height="338" fill="#171D22"/><rect width="10" height="338" fill="#13B8AD"/>
+<rect x="38" y="40" width="41" height="4" rx="2" fill="#13B8AD"/>
+<text class="kicker" x="41" y="76">01 / CITY COMPANION</text>
+<text class="heading" x="39" y="137">PARICHAY In</text>
+<text class="desc" x="41" y="171">Voice-first city itinerary planning</text>
+<text class="metric" x="40" y="273">3</text>
+<text class="mlabel" x="43" y="300">DOCUMENT FORMATS</text>
+<g transform="translate(665,58)"><rect width="341" height="227" rx="16" fill="#242D31" stroke="#485456"/><path d="M0 37H341" stroke="#485456"/><circle cx="22" cy="19" r="5" fill="#D7A98A"/><circle cx="41" cy="19" r="5" fill="#B7C8AA"/><circle cx="60" cy="19" r="5" fill="#93ADC7"/>
+<g transform="translate(10,15)"><path d="M35 150 C70 72 127 178 183 89 S262 99 302 48" fill="none" stroke="#16b8af" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="35" cy="150" r="11" fill="#D7A98A"/><circle cx="183" cy="89" r="11" fill="#F5F3EE"/><circle cx="302" cy="48" r="11" fill="#16b8af"/>
+        <rect x="58" y="186" width="92" height="13" rx="6" fill="#405359"/><rect x="162" y="186" width="133" height="13" rx="6" fill="#405359"/></g></g></g></svg>
